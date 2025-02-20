@@ -43,7 +43,7 @@ fn v2() {
     map.insert(santa_coord, 2);
 
     data.chars().for_each(|c| {
-        let mut current_mover = if n % 2 == 0 {
+        let current_mover = if n % 2 == 0 {
             &mut santa_coord
         } else {
             &mut robot_coord

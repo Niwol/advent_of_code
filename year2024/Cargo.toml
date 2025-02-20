@@ -1,0 +1,18 @@
+[package]
+name = "year2024"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "day01"
+path = "day01/bin/main.rs"
+
+[[bin]]
+name = "day02"
+path = "day02/bin/main.rs"
+
+[[bin]]
+name = "day03"
+path = "day03/bin/main.rs"
+
+[dependencies]
