@@ -3,6 +3,7 @@ resolver = "2"
 members = [
     "year2015",
     "year2024",
+    "year2026",
     "day01",
     "day02",
     "day03",
